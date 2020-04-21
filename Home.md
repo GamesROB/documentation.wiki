@@ -21,3 +21,8 @@ As of right now the games we offer are:
 - Memory
 - 2048
 For more information about individual games, click their names in the list. Or for more general information, [click here](example.com)
+
+## Do you have a Discord Server? 
+Of course!
+
+[![You can join it here](https://discordapp.com/api/guilds/345259986303057930/widget.png?style=banner2)](https://discord.gg/S8vD6Q5)
