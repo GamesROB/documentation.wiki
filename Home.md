@@ -1,6 +1,23 @@
-# Welcome to GamesROB's Documentation.
-A few things to know about the wiki before you continue are:
-- All content here is written and maintained by the bot's owners, `Fin#1337` and `deprilula28#3609`.
-- Although we will try our best, this may not always be updated, it may be missing pages, and it may have deprecated and outdated information. 
-- If something in the Wiki doesn't line up with what actually happens, or if you'd just like to suggest a change then let us know in our [in our support server](https://discord.gg/mSdfqtd).
-- Keep in mind that this documentation "project" was started on April 19th of 2020 and it probably won't be complete for a while.
+# GamesROB Docs
+Welcome to GamesROB's Documentation! This is where you can find information about all of the features, games, and commands.
+***
+
+## How do I get the bot in the first place?
+
+To add the bot to a server you either own or have the Manage Server permission in, you can [click here for the normal bot](https://discordapp.com/oauth2/authorize?client_id=383995098754711555&scope=bot&permissions=347136) or if you pledged Premium on our [Patreon](https://patreon.com/gamesrob) you can [click here for the Premium bot](https://discordapp.com/api/oauth2/authorize?client_id=517340282015055872&permissions=0&redirect_uri=https%3A%2F%2Fgamesrob.com%2Fpremiumoauth&response_type=code&scope=identify%20bot).
+***
+
+## What games can I play?
+As of right now the games we offer are: 
+- Connect4
+- Tic Tac Toe
+- Minesweeper
+- Hangman
+- Detective
+- Roulette
+- Quiz
+- Uno
+- Town Country River
+- Memory
+- 2048
+For more information about individual games, click their names in the list. Or for more general information, [click here](example.com)
