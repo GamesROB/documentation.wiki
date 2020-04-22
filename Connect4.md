@@ -2,6 +2,7 @@
 Connect4 is a simple game where you need to get 4 tiles in a row before your opponents. 
 | | |
 | :---: | :---: |
+| Singleplayer | ❌ |
 | AI Support | ✔️ |
 | Premium Bot Players | Min: 2, Max: 6 |
 | Normal Bot Players | Min: 2, Max: 4 |
