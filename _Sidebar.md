@@ -4,3 +4,5 @@
 - [What games do we have](https://github.com/GamesROB/documentation/wiki#what-games-can-i-play)
 - [Support Server](https://github.com/GamesROB/documentation/wiki/Home/_edit#do-you-have-a-discord-server)
 [Credits](https://github.com/GamesROB/documentation/wiki/credits#credits)
+Games
+- [Connect4](https://github.com/GamesROB/documentation/wiki/connect4)
