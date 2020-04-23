@@ -18,19 +18,19 @@ It wouldn't have been possible to get GamesROB to where it is today without all 
 
 # Tools
 ## Bot
-- net.dv8tion:JDA:4.1.1_129
-- com.google.code.gson:gson:2.8.0
-- com.github.kevinsawicki:http-request:6.0
-- org.projectlombok:lombok:1.18.12
-- org.java-websocket:Java-WebSocket:1.3.8
-- postgresql:postgresql:9.1-901-1.jdbc4
-- org.yaml:snakeyaml:1.19
-- com.vdurmont:emoji-java:4.0.0
-- org.unbescape:unbescape:1.0
-- club.minnced:discord-webhooks:0.3.0
+- [PostgreSQL JDBC Driver](https://jdbc.postgresql.org/) ([GitHub](https://github.com/pgjdbc/pgjdbc/))
+- [Discord-Webhooks](https://mvnrepository.com/artifact/club.minnced/discord-webhooks?repo=jcenter/) ([GitHub](https://github.com/MinnDevelopment/discord-webhooks))
+- [Java-WebSocket](https://tootallnate.github.io/Java-WebSocket/) ([GitHub](https://github.com/TooTallNate/Java-WebSocket/))
+- [Http Request](https://kevinsawicki.github.io/http-request/) ([GitHub](https://github.com/kevinsawicki/http-request/))
+- [SnakeYAML](https://mvnrepository.com/artifact/org.yaml/snakeyaml/) ([GitHub](https://github.com/asomov/snakeyaml/))
+- [unbescape](https://www.unbescape.org/) ([GitHub](https://github.com/unbescape/unbescape/))
+- [emoji-java](https://mvnrepository.com/artifact/com.vdurmont/emoji-java/) ([GitHub](https://github.com/vdurmont/emoji-java/))
+- [Lombok](https://projectlombok.org/) ([GitHub](https://github.com/rzwitserloot/lombok))
+- [Gson](https://mvnrepository.com/artifact/com.google.code.gson/gson/) ([GitHub](https://github.com/google/gson/))
+- [JDA](https://bintray.com/dv8fromtheworld/maven/JDA/) ([GitHub](https://github.com/DV8FromTheWorld/JDA/))
+
 
 ## Website
-
 ### Node Packages
 - [simple-jsonrpc-js](https://www.npmjs.com/package/simple-jsonrpc-js/) ([GitHub](https://github.com/jershell/simple-jsonrpc-js/))
 - [cookie-parser](https://www.npmjs.com/package/cookie-parser/) ([GitHub](https://github.com/expressjs/cookie-parser/))
@@ -52,7 +52,6 @@ It wouldn't have been possible to get GamesROB to where it is today without all 
 - [glfx.js](https://evanw.github.io/glfx.js/) ([GitHub](https://github.com/evanw/glfx.js/))
 
 ## Web Apps and Services
-
 - [Cloudflare](https://www.cloudflare.com/)
 - [Nexril](https://nexril.net/billing/aff.php?aff=3/)
 - [Trello](https://trello.com/bigfinfrank/recommend/)
@@ -65,15 +64,17 @@ It wouldn't have been possible to get GamesROB to where it is today without all 
 
 ## Art
 - [Font Awesome](https://fontawesome.com/) ([GitHub](https://github.com/FortAwesome/Font-Awesome/))
+- [HTTP Cats](https://http.cat/) ([GitHub](https://github.com/httpcats/http.cat/))
 - [Joypixels](https://www.joypixels.com/) ([GitHub](https://github.com/joypixels/emoji-assets/))
 - [Smash Icons](https://smashicons.com/)
-- [Good Ware](https://www.flaticon.com/authors/good-ware)
-- [phatplus](https://www.flaticon.com/authors/phatplus)
+- [Good Ware](https://www.flaticon.com/authors/good-ware/)
+- [phatplus](https://www.flaticon.com/authors/phatplus/)
 - [Freepik](https://www.freepik.com/)
 
 ## Software
 - [Visual Studio Code](https://code.visualstudio.com/) ([GitHub](https://github.com/Microsoft/vscode/))
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) ([GitHub](https://github.com/JetBrains/intellij-community/))
+- [PostgreSQL](https://www.postgresql.org/) ([GitHub](https://github.com/postgres/postgres/))
 - [Node.js](https://nodejs.org/) ([GitHub](https://github.com/nodejs/node/))
 - [Gradle](https://gradle.org/) ([GitHub](https://github.com/gradle/gradle/))
 - [NPM](https://npmjs.com/) ([GitHub](https://github.com/npm/cli/))
