@@ -34,10 +34,10 @@ It wouldn't have been possible to get GamesROB to where it is today without all 
 ### Node Packages
 - [simple-jsonrpc-js](https://www.npmjs.com/package/simple-jsonrpc-js/) ([GitHub](https://github.com/jershell/simple-jsonrpc-js/))
 - [cookie-parser](https://www.npmjs.com/package/cookie-parser/) ([GitHub](https://github.com/expressjs/cookie-parser/))
-- [showdown](https://www.npmjs.com/package/showdown/) ([GitHub](https://github.com/showdownjs/showdown/))
+- [Showdown](https://www.npmjs.com/package/showdown/) ([GitHub](https://github.com/showdownjs/showdown/))
 - [express](https://www.npmjs.com/package/express/) ([GitHub](https://github.com/expressjs/express/))
 - [js-yaml](https://www.npmjs.com/package/js-yaml/) ([GitHub](https://github.com/nodeca/js-yaml/))
-- [redis](https://www.npmjs.com/package/redis/) ([GitHub](https://github.com/NodeRedis/node-redis/))
+- [Redis](https://www.npmjs.com/package/redis/) ([GitHub](https://github.com/NodeRedis/node-redis/))
 - [pug](https://www.npmjs.com/package/pug/) ([GitHub](https://github.com/pugjs/pug/tree/master/packages/pug/))
 - [pg](https://www.npmjs.com/package/pg/) ([GitHub](https://github.com/brianc/node-postgres/))
 - [ws](https://www.npmjs.com/package/ws) ([GitHub](https://github.com/websockets/ws))
@@ -45,11 +45,11 @@ It wouldn't have been possible to get GamesROB to where it is today without all 
 - [Google AdSense](https://adsense.google.com/) ([GitHub](https://github.com/googleads/))
 - [imagesLoaded](https://imagesloaded.desandro.com/) ([GitHub](https://github.com/desandro/imagesloaded/))
 - [Materialize](https://materializecss.com/) ([GitHub](https://github.com/Dogfalo/materialize/))
+- [Odometer](https://github.hubspot.com/odometer/docs/welcome/) ([GitHub](https://github.com/HubSpot/odometer/))
 - [higlight.js](https://highlightjs.org/) ([GitHub](https://github.com/highlightjs/highlight.js/))
 - [Vibrant.js](https://jariz.github.io/vibrant.js/) ([GitHub](https://github.com/jariz/vibrant.js/))
-- [Odometer](https://github.hubspot.com/odometer/docs/welcome/) ([GitHub](https://github.com/HubSpot/odometer/))
+- [jQuery](https://jquery.com/) ([GitHub](https://github.com/jquery/jquery/))
 - [glfx.js](https://evanw.github.io/glfx.js/) ([GitHub](https://github.com/evanw/glfx.js/))
-- [jquery](https://jquery.com/) ([GitHub](https://github.com/jquery/jquery/))
 
 ## Web Apps and Services
 
@@ -58,8 +58,9 @@ It wouldn't have been possible to get GamesROB to where it is today without all 
 - [Trello](https://trello.com/bigfinfrank/recommend/)
 
 ## APIs
-- [BotBlock API](https://botblock.org/) ([GitHub](https://github.com/botblock/BotBlock.org/))
 - [Discord Developer API](https://discordapp.com/developers/docs/intro/)
+- [BotBlock API](https://botblock.org/) ([GitHub](https://github.com/botblock/BotBlock.org/))
+- [Open Trivia DB](https://opentdb.com/)
 - [Twitch API](https://dev.twitch.tv/docs/)
 
 ## Art
