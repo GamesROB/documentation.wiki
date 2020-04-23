@@ -9,10 +9,10 @@ It wouldn't have been possible to get GamesROB to where it is today without all 
 - `soDanindi#9889` - Moderator, Support
 
 ## Former Support Server Staff
-- `Mary Johanna#0420` - Administrator, Moderator, Support
 - `Jazzy Spazzy♫#0691` - Administrator, Moderator, Support
-- `Not Hamel#5995 - Administrator, Moderator, Support
-- `dirtify#3776` - Administrator, Moderator
+- `Mary Johanna#0420` - Administrator, Moderator, Support
+- `Not Hamel#5995` - Administrator, Moderator, Support
 - `NK17#1975` - Administrator, Moderator, Support
+- `dirtify#3776` - Administrator, Moderator
 - `Dream#9616` - Moderator
 
