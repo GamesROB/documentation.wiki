@@ -9,6 +9,14 @@
 ### [Games](https://github.com/GamesROB/documentation/wiki/Games)
 - [Connect4](https://github.com/GamesROB/documentation/wiki/Connect4)
 - [Tic Tac Toe](https://github.com/GamesROB/documentation/wiki/Tic-Tac-Toe)
-
+- Minesweeper
+- Hangman
+- Detective
+- Roulette
+- Quiz
+- Uno
+- Town Country River
+- Memory
+- 2048
 ### Commands
 - Documentation coming soon™
