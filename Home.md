@@ -20,7 +20,7 @@ As of right now the games we offer are:
 - Town Country River
 - Memory
 - 2048
-For more information about individual games, click their names in the list. Or for more general information, [click here](example.com)
+For more information about individual games, click their names in the list. Or for more general information, [click here](https://github.com/GamesROB/documentation/wiki/Home/Games).
 
 ***
 ## Do you have a Discord Server? 
