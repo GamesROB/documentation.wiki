@@ -9,8 +9,8 @@ To add the bot to a server you either own or have the Manage Server permission i
 ***
 ## What games can I play?
 As of right now the games we offer are: 
-- Connect4
-- Tic Tac Toe
+- [Connect4](https://github.com/GamesROB/documentation/wiki/Connect4)
+- [Tic Tac Toe](https://github.com/GamesROB/documentation/wiki/Tic-Tac-Toe)
 - Minesweeper
 - Hangman
 - Detective
