@@ -1,13 +1,14 @@
 ## Contents
-[Home](https://github.com/GamesROB/documentation/wiki#gamesrob-docs)
+### [Home](https://github.com/GamesROB/documentation/wiki#gamesrob-docs)
 - [Adding the bot](https://github.com/GamesROB/documentation/wiki/Home#how-do-i-get-the-bot-in-the-first-place)
 - [What games do we have](https://github.com/GamesROB/documentation/wiki/Home#what-games-can-i-play)
 - [Support Server](https://github.com/GamesROB/documentation/wiki/Home#do-you-have-a-discord-server)
 
-[Credits](https://github.com/GamesROB/documentation/wiki/Credits#credits)
+### [Credits](https://github.com/GamesROB/documentation/wiki/Credits#credits)
 
-### Games
+### [Games](https://github.com/GamesROB/documentation/wiki/Games)
 - [Connect4](https://github.com/GamesROB/documentation/wiki/Connect4)
 - [Tic Tac Toe](https://github.com/GamesROB/documentation/wiki/Tic-Tac-Toe)
 
-### Commands 
+### Commands
+- Documentation coming soon™
