@@ -21,13 +21,13 @@ A Brief text describing the game and the basics of the game.
 
 | | |
 | :---: | :---: |
-| Singleplayer | <✔️ or ❌> |
-| AI Support | <✔️ or ❌> |
+| Singleplayer | ✔️ or ❌ |
+| AI Support | ✔️ or ❌ |
 | Premium Bot Players | Min: X, Max: X |
 | Normal Bot Players | Min: X, Max: X |
 
 ## How To Play
-More detailed text explaining how to play the game, how to win it and other basic mechanics>
+More detailed text explaining how to play the game, how to win it and other basic mechanics
 
 ## Settings
 | Key | Default | Restrictions | Description |
