@@ -20,5 +20,5 @@ In Minesweeper, the board has 6 columns, each with their own letter and 6 rows w
 ## Gamemodes
 | Name | Description |
 | :---: | --- |
-| Knight Paths | The number each tile shows is the number of bombs knight paths (from chess) away instead of how many boms are around the tile |
+| Knight Paths | The number each tile shows is the number of bombs knight paths (from chess) away instead of how many bombs are around the tile |
 | House | The number each tile shows only counts the top three tiles. |
