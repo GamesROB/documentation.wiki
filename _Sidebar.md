@@ -4,12 +4,12 @@
 - [What games do we have](https://github.com/GamesROB/documentation/wiki/Home#what-games-can-i-play)
 - [Support Server](https://github.com/GamesROB/documentation/wiki/Home#do-you-have-a-discord-server)
 
-### [Credits](https://github.com/GamesROB/documentation/wiki/Credits#credits)
+### [Credits](https://github.com/GamesROB/documentation/wiki/Credits)
 
 ### [Games](https://github.com/GamesROB/documentation/wiki/Games)
 - [Connect4](https://github.com/GamesROB/documentation/wiki/Connect4)
 - [Tic Tac Toe](https://github.com/GamesROB/documentation/wiki/Tic-Tac-Toe)
-- Minesweeper
+- [Minesweeper](https://github.com/GamesROB/documentation/wiki/Minesweeper)
 - Hangman
 - Detective
 - Roulette
@@ -19,4 +19,4 @@
 - Memory
 - 2048
 ### Commands
-- Documentation coming soon™
+- *Documentation coming soon™*
