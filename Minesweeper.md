@@ -13,9 +13,12 @@ In Minesweeper, the board has 6 columns, each with their own letter and 6 rows w
 ## Settings
 | Key | Default | Restrictions | Description |
 | --- | :---: | :---: | --- |
-| `name` | X | Min: X, Max: X | A brief description |
+| `rows` | 6 | Min: 4, Max: 6 | Changes the amount of rows on the board |
+| `columns` | 6 | Min: 4, Max: 6 | Changes the amount of columns on the board |
+| `bombs` | 12 | Min: 2, Max: 30 | Changes the number of bombs on the board |
 
 ## Gamemodes
 | Name | Description |
 | :---: | --- |
-| Name | A brief description | 
+| Knight Paths | The number each tile shows is the number of bombs knight paths (from chess) away instead of how many boms are around the tile |
+| House | The number each tile shows only counts the top three tiles. |
