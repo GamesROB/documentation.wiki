@@ -3,7 +3,7 @@ As the bot is called **Games**ROB, I'm sure you already know that our main focus
 The games we currently support are: 
 - [Connect4](https://github.com/GamesROB/documentation/wiki/Connect4)
 - [Tic Tac Toe](https://github.com/GamesROB/documentation/wiki/Tic-Tac-Toe)
-- Minesweeper
+- [Minesweeper](https://github.com/GamesROB/documentation/wiki/Minesweeper)
 - Hangman
 - Detective
 - Roulette
