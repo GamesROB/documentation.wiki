@@ -18,5 +18,5 @@
 - Town Country River
 - Memory
 - 2048
-### Commands
+### [Commands](https://github.com/GamesROB/documentation/wiki/Commands)
 - *Documentation coming soon™*
