@@ -6,7 +6,6 @@ It wouldn't have been possible to get GamesROB to where it is today without all 
 - `deprilula28#3609` - Owner, Developer, Administrator, Moderator, Support
 - `Fin#1337` - Owner, Manager, Administrator, Moderator, Support
 - `Piχal Aqua#2287` - Administrator, Moderator, Support
-- `soDanindi#9889` - Moderator, Support
 
 ## Former Support Server Staff
 - `Jazzy Spazzy♫#0691` - Administrator, Moderator, Support
